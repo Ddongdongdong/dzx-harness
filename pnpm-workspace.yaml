@@ -18,6 +18,7 @@ overrides:
   'extract-zip>yauzl': '3.4.0'
   '@deepseek-ai/cosmokit': 'link:vendor/cosmokit'
   '@deepseek-ai/schemastery': 'link:vendor/schemastery'
+  'cross-spawn@7.0.6': '7.1.2'
 
 peerDependencyRules:
   allowedVersions:
